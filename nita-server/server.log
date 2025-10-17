@@ -1,0 +1,6 @@
+
+> password-manager-server@1.0.0 start
+> node server.js
+
+Password Manager Server running on http://localhost:4000
+Connected to SQLite database: /home/ncra/nitadash/password-manager-demo/password-manager-server/data.sqlite
